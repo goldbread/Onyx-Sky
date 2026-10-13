@@ -1,0 +1,2485 @@
+fileFormatVersion: 2
+guid: e684fb2e85f77f54685091d89467a4d5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -546384519778973963
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_0
+  - first:
+      213: 6657787052157463949
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_1
+  - first:
+      213: -2086408218366724433
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_2
+  - first:
+      213: 3714487612153526625
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_3
+  - first:
+      213: -4590774011903420857
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_4
+  - first:
+      213: 8063715018755976714
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_5
+  - first:
+      213: 5110846671729299169
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_6
+  - first:
+      213: 7358062968749760579
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_7
+  - first:
+      213: -846801300752017638
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_8
+  - first:
+      213: 6632151905485307033
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_9
+  - first:
+      213: 1783867870438520961
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_10
+  - first:
+      213: -2252971768054227067
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_11
+  - first:
+      213: 8815735985772776123
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_12
+  - first:
+      213: 7637265426557838870
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_13
+  - first:
+      213: 3979285014561237209
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_14
+  - first:
+      213: 6396302131807637130
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_15
+  - first:
+      213: 106129681073579890
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_16
+  - first:
+      213: -2324565256781227296
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_17
+  - first:
+      213: 6564757224730289732
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_18
+  - first:
+      213: 6443951325587367262
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_19
+  - first:
+      213: -3845782428907667523
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_20
+  - first:
+      213: -9209992144514768635
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_21
+  - first:
+      213: -4318647763157442334
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_22
+  - first:
+      213: 3860088316898423781
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_23
+  - first:
+      213: 3998432428925459345
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_24
+  - first:
+      213: 243216173133253771
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_25
+  - first:
+      213: 8845719109869553433
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_26
+  - first:
+      213: -4054174230164628632
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_27
+  - first:
+      213: 6186661763662533315
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_28
+  - first:
+      213: -5307074994190752285
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_29
+  - first:
+      213: 6593795631258060733
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_30
+  - first:
+      213: 8057382427942425965
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_31
+  - first:
+      213: -3076494216860043618
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_32
+  - first:
+      213: -5326431684551924572
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_33
+  - first:
+      213: -3074715075918061876
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_34
+  - first:
+      213: 2423223234542531802
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_35
+  - first:
+      213: -8455029725066894571
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_36
+  - first:
+      213: -8955638605085507866
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_37
+  - first:
+      213: 1633617657615734078
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_38
+  - first:
+      213: 2030491102319263028
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_39
+  - first:
+      213: 134938265132446989
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_40
+  - first:
+      213: 5222317387357392273
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_41
+  - first:
+      213: 3781499070387449602
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_42
+  - first:
+      213: -7223837988900640152
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_43
+  - first:
+      213: -9164664804189515733
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_44
+  - first:
+      213: -5363231981792441672
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_45
+  - first:
+      213: -9018381000932636015
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_46
+  - first:
+      213: -387273757180574940
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_47
+  - first:
+      213: 7232759485359999140
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_48
+  - first:
+      213: -5805163411275182808
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_49
+  - first:
+      213: 2758412341864803188
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_50
+  - first:
+      213: -4704185464837800460
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_51
+  - first:
+      213: 19629193872548653
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_52
+  - first:
+      213: 4696050902311993192
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_53
+  - first:
+      213: 7131733789344792153
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_54
+  - first:
+      213: -8564492326526805036
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_55
+  - first:
+      213: 2622549009092444877
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_56
+  - first:
+      213: 4665872018440925036
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_57
+  - first:
+      213: 4070381209968181943
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_58
+  - first:
+      213: 1427783522609421765
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_59
+  - first:
+      213: -2101445228639873401
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_60
+  - first:
+      213: -2686848757382323000
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_61
+  - first:
+      213: 5411953551902979794
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_62
+  - first:
+      213: -6838269428083172238
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_63
+  - first:
+      213: 2746824263528914046
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_64
+  - first:
+      213: 8310334343524627052
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_65
+  - first:
+      213: 3702044327966906788
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_66
+  - first:
+      213: 5913784717917087909
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_67
+  - first:
+      213: -417865417122243246
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_68
+  - first:
+      213: 4345565953584193311
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_69
+  - first:
+      213: 5985280515496421849
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_70
+  - first:
+      213: -4924380731290740305
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_71
+  - first:
+      213: 3833155175527006829
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_72
+  - first:
+      213: 8917064853812674968
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_73
+  - first:
+      213: 3855692385824235927
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_74
+  - first:
+      213: 913827626901964431
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_75
+  - first:
+      213: 3790105689823015937
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_76
+  - first:
+      213: 113896820516410049
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_77
+  - first:
+      213: -1777347219050543064
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_78
+  - first:
+      213: 7793434343754611366
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_79
+  - first:
+      213: 2895661641856184404
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_80
+  - first:
+      213: -8599432761892540715
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_81
+  - first:
+      213: -4294848672234572867
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_82
+  - first:
+      213: -8916914461904736336
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_83
+  - first:
+      213: -3211937646875090537
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_84
+  - first:
+      213: -3627299761563631716
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_85
+  - first:
+      213: 4666956105999641904
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_86
+  - first:
+      213: 2002986396683189212
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_87
+  - first:
+      213: -70024322962986275
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_88
+  - first:
+      213: -3533579182142729956
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_89
+  - first:
+      213: 9092002271908265066
+    second: placeholder-tiles-flat-base-32x32-ocean-wash_90
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_0
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 799
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f64dc39c2ada68f0800000000000000
+      internalID: -546384519778973963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_1
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 799
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8d6a0aac06356c50800000000000000
+      internalID: 6657787052157463949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_2
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 735
+        width: 34
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa6bbc797c69b03e0800000000000000
+      internalID: -2086408218366724433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_3
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 735
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 169fff49dc28c8330800000000000000
+      internalID: 3714487612153526625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_4
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 735
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 746d660fb5b4a40c0800000000000000
+      internalID: -4590774011903420857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_5
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 767
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0eaeee061218ef60800000000000000
+      internalID: 8063715018755976714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_6
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 767
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ee89e138ff5de640800000000000000
+      internalID: 5110846671729299169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_7
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 767
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 340294f09471d1660800000000000000
+      internalID: 7358062968749760579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_8
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 768
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a17565914be8f34f0800000000000000
+      internalID: -846801300752017638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_9
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 768
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99cb1e6f4032a0c50800000000000000
+      internalID: 6632151905485307033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_10
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 736
+        width: 97
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18878b7706291c810800000000000000
+      internalID: 1783867870438520961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_11
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 736
+        width: 97
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58fd42c1d16dbb0e0800000000000000
+      internalID: -2252971768054227067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_12
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 608
+        width: 113
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bba4d99db29c75a70800000000000000
+      internalID: 8815735985772776123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_13
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 608
+        width: 113
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6162a5501740df960800000000000000
+      internalID: 7637265426557838870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_14
+      rect:
+        serializedVersion: 2
+        x: 1567
+        y: 639
+        width: 50
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d825f833a2493730800000000000000
+      internalID: 3979285014561237209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_15
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 639
+        width: 50
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8ec77a56ea34c850800000000000000
+      internalID: 6396302131807637130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_16
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 735
+        width: 98
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2772484f16c097100800000000000000
+      internalID: 106129681073579890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_17
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 639
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ea175c073c7dbfd0800000000000000
+      internalID: -2324565256781227296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_18
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 639
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4466ab01ae3ba1b50800000000000000
+      internalID: 6564757224730289732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_19
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 703
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e55ea8fc6938d6950800000000000000
+      internalID: 6443951325587367262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_20
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 703
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbff489b14901aac0800000000000000
+      internalID: -3845782428907667523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_21
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 639
+        width: 97
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5012f02f0f88f2080800000000000000
+      internalID: -9209992144514768635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_22
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 639
+        width: 97
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e027f69db41114c0800000000000000
+      internalID: -4318647763157442334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_23
+      rect:
+        serializedVersion: 2
+        x: 1471
+        y: 639
+        width: 66
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e3bd526fd9c19530800000000000000
+      internalID: 3860088316898423781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_24
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 447
+        width: 82
+        height: 322
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19b11880c194d7730800000000000000
+      internalID: 3998432428925459345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_25
+      rect:
+        serializedVersion: 2
+        x: 1839
+        y: 447
+        width: 82
+        height: 322
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8ccc3322d3106300800000000000000
+      internalID: 243216173133253771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_26
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 671
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 917c8aee9ae42ca70800000000000000
+      internalID: 8845719109869553433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_27
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 639
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86b9e71840eacb7c0800000000000000
+      internalID: -4054174230164628632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_28
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 639
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c2d89088107bd550800000000000000
+      internalID: 6186661763662533315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_29
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 671
+        width: 66
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e5e6ee296b7956b0800000000000000
+      internalID: -5307074994190752285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_30
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 511
+        width: 130
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db7c8a2f03ed18b50800000000000000
+      internalID: 6593795631258060733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_31
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 576
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d659bfcd0a291df60800000000000000
+      internalID: 8057382427942425965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_32
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 543
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e96738a4fc81e45d0800000000000000
+      internalID: -3076494216860043618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_33
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 576
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a4a5e18a96b416b0800000000000000
+      internalID: -5326431684551924572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_34
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 543
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cce9d52ddea6455d0800000000000000
+      internalID: -3074715075918061876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_35
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 576
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad4716a61b401a120800000000000000
+      internalID: 2423223234542531802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_36
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 543
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 513e4000343b9aa80800000000000000
+      internalID: -8455029725066894571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_37
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 576
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ee7a1f332e27b380800000000000000
+      internalID: -8955638605085507866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_38
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 543
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e35ddf4ba96cba610800000000000000
+      internalID: 1633617657615734078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_39
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 576
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43db45946e0cd2c10800000000000000
+      internalID: 2030491102319263028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_40
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 543
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d05b3df13a56fd100800000000000000
+      internalID: 134938265132446989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_41
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 576
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19d88c9aef5697840800000000000000
+      internalID: 5222317387357392273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_42
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 543
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20fe9e88e559a7430800000000000000
+      internalID: 3781499070387449602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_43
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 479
+        width: 66
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86aea946f95cfbb90800000000000000
+      internalID: -7223837988900640152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_44
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 479
+        width: 66
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2052c4cae190d080800000000000000
+      internalID: -9164664804189515733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_45
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 544
+        width: 66
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ba4f3d9de8f195b0800000000000000
+      internalID: -5363231981792441672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_46
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 544
+        width: 66
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19a4746d24648d280800000000000000
+      internalID: -9018381000932636015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_47
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 479
+        width: 224
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 423cb68d19020aaf0800000000000000
+      internalID: -387273757180574940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_48
+      rect:
+        serializedVersion: 2
+        x: 1503
+        y: 559
+        width: 194
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a848be5e6cef5460800000000000000
+      internalID: 7232759485359999140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_49
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 447
+        width: 66
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82d09df62aaef6fa0800000000000000
+      internalID: -5805163411275182808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_50
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 447
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47ba7e40969d74620800000000000000
+      internalID: 2758412341864803188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_51
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 447
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fd79ca5e3067beb0800000000000000
+      internalID: -4704185464837800460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_52
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 447
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d232008d5acb54000800000000000000
+      internalID: 19629193872548653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_53
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 447
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86f75773a69bb2140800000000000000
+      internalID: 4696050902311993192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_54
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 447
+        width: 96
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95efb8a881209f260800000000000000
+      internalID: 7131733789344792153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_55
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 447
+        width: 96
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4db9fcb0b9fc42980800000000000000
+      internalID: -8564492326526805036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_56
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 479
+        width: 130
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc2020dcd6a256420800000000000000
+      internalID: 2622549009092444877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_57
+      rect:
+        serializedVersion: 2
+        x: 1503
+        y: 479
+        width: 194
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6f2b9241e180c040800000000000000
+      internalID: 4665872018440925036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_58
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 255
+        width: 194
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b204980526ec7830800000000000000
+      internalID: 4070381209968181943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_59
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 223
+        width: 130
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cd5a419c8180d310800000000000000
+      internalID: 1427783522609421765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_60
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 287
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7861bffc2ba26d2e0800000000000000
+      internalID: -2101445228639873401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_61
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 351
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c4e60b6a4566bad0800000000000000
+      internalID: -2686848757382323000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_62
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 287
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d6371ae41f1b1b40800000000000000
+      internalID: 5411953551902979794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_63
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 336
+        width: 224
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27c50b49f269911a0800000000000000
+      internalID: -6838269428083172238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_64
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 367
+        width: 322
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7c90184d1eae1620800000000000000
+      internalID: 2746824263528914046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_65
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 31
+        width: 194
+        height: 386
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c62b38e2e0d345370800000000000000
+      internalID: 8310334343524627052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_66
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 223
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a99737b3bd406330800000000000000
+      internalID: 3702044327966906788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_67
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 127
+        width: 66
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a8e49d4edbf11250800000000000000
+      internalID: 5913784717917087909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_68
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 127
+        width: 66
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25d1288fd91733af0800000000000000
+      internalID: -417865417122243246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_69
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 255
+        width: 322
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1fda63063d8e4c30800000000000000
+      internalID: 4345565953584193311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_70
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 127
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d92b3fdaecff0350800000000000000
+      internalID: 5985280515496421849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_71
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 127
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa913acb0d519abb0800000000000000
+      internalID: -4924380731290740305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_72
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 127
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d62cc3eb25a123530800000000000000
+      internalID: 3833155175527006829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_73
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 127
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89100aa6d37cfbb70800000000000000
+      internalID: 8917064853812674968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_74
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 127
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7916b3cebcb228530800000000000000
+      internalID: 3855692385824235927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_75
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 127
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f860e6f82619eac00800000000000000
+      internalID: 913827626901964431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_76
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 127
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10476174b09299430800000000000000
+      internalID: 3790105689823015937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_77
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 127
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c25de70e84a49100800000000000000
+      internalID: 113896820516410049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_78
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 127
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 828c6fdfe189557e0800000000000000
+      internalID: -1777347219050543064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_79
+      rect:
+        serializedVersion: 2
+        x: 1311
+        y: 31
+        width: 386
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aab2d78e37d72c60800000000000000
+      internalID: 7793434343754611366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_80
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 31
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 450ff80ebe47f2820800000000000000
+      internalID: 2895661641856184404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_81
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 31
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dee98df67da8a880800000000000000
+      internalID: -8599432761892540715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_82
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 31
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db3766f33e1a564c0800000000000000
+      internalID: -4294848672234572867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_83
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 31
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bfef9d6a81c04480800000000000000
+      internalID: -8916914461904736336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_84
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 31
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7916e4d4ab7ec63d0800000000000000
+      internalID: -3211937646875090537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_85
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 31
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9ff32ac51e39adc0800000000000000
+      internalID: -3627299761563631716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_86
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 31
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03de2701adb54c040800000000000000
+      internalID: 4666956105999641904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_87
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 31
+        width: 66
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdbbd38f3890ccb10800000000000000
+      internalID: 2002986396683189212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_88
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 31
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dda6720df39370ff0800000000000000
+      internalID: -70024322962986275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_89
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 31
+        width: 194
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c11daae947436fec0800000000000000
+      internalID: -3533579182142729956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: placeholder-tiles-flat-base-32x32-ocean-wash_90
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 31
+        width: 194
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6cf22215e74d2e70800000000000000
+      internalID: 9092002271908265066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      placeholder-tiles-flat-base-32x32-ocean-wash_0: -546384519778973963
+      placeholder-tiles-flat-base-32x32-ocean-wash_1: 6657787052157463949
+      placeholder-tiles-flat-base-32x32-ocean-wash_10: 1783867870438520961
+      placeholder-tiles-flat-base-32x32-ocean-wash_11: -2252971768054227067
+      placeholder-tiles-flat-base-32x32-ocean-wash_12: 8815735985772776123
+      placeholder-tiles-flat-base-32x32-ocean-wash_13: 7637265426557838870
+      placeholder-tiles-flat-base-32x32-ocean-wash_14: 3979285014561237209
+      placeholder-tiles-flat-base-32x32-ocean-wash_15: 6396302131807637130
+      placeholder-tiles-flat-base-32x32-ocean-wash_16: 106129681073579890
+      placeholder-tiles-flat-base-32x32-ocean-wash_17: -2324565256781227296
+      placeholder-tiles-flat-base-32x32-ocean-wash_18: 6564757224730289732
+      placeholder-tiles-flat-base-32x32-ocean-wash_19: 6443951325587367262
+      placeholder-tiles-flat-base-32x32-ocean-wash_2: -2086408218366724433
+      placeholder-tiles-flat-base-32x32-ocean-wash_20: -3845782428907667523
+      placeholder-tiles-flat-base-32x32-ocean-wash_21: -9209992144514768635
+      placeholder-tiles-flat-base-32x32-ocean-wash_22: -4318647763157442334
+      placeholder-tiles-flat-base-32x32-ocean-wash_23: 3860088316898423781
+      placeholder-tiles-flat-base-32x32-ocean-wash_24: 3998432428925459345
+      placeholder-tiles-flat-base-32x32-ocean-wash_25: 243216173133253771
+      placeholder-tiles-flat-base-32x32-ocean-wash_26: 8845719109869553433
+      placeholder-tiles-flat-base-32x32-ocean-wash_27: -4054174230164628632
+      placeholder-tiles-flat-base-32x32-ocean-wash_28: 6186661763662533315
+      placeholder-tiles-flat-base-32x32-ocean-wash_29: -5307074994190752285
+      placeholder-tiles-flat-base-32x32-ocean-wash_3: 3714487612153526625
+      placeholder-tiles-flat-base-32x32-ocean-wash_30: 6593795631258060733
+      placeholder-tiles-flat-base-32x32-ocean-wash_31: 8057382427942425965
+      placeholder-tiles-flat-base-32x32-ocean-wash_32: -3076494216860043618
+      placeholder-tiles-flat-base-32x32-ocean-wash_33: -5326431684551924572
+      placeholder-tiles-flat-base-32x32-ocean-wash_34: -3074715075918061876
+      placeholder-tiles-flat-base-32x32-ocean-wash_35: 2423223234542531802
+      placeholder-tiles-flat-base-32x32-ocean-wash_36: -8455029725066894571
+      placeholder-tiles-flat-base-32x32-ocean-wash_37: -8955638605085507866
+      placeholder-tiles-flat-base-32x32-ocean-wash_38: 1633617657615734078
+      placeholder-tiles-flat-base-32x32-ocean-wash_39: 2030491102319263028
+      placeholder-tiles-flat-base-32x32-ocean-wash_4: -4590774011903420857
+      placeholder-tiles-flat-base-32x32-ocean-wash_40: 134938265132446989
+      placeholder-tiles-flat-base-32x32-ocean-wash_41: 5222317387357392273
+      placeholder-tiles-flat-base-32x32-ocean-wash_42: 3781499070387449602
+      placeholder-tiles-flat-base-32x32-ocean-wash_43: -7223837988900640152
+      placeholder-tiles-flat-base-32x32-ocean-wash_44: -9164664804189515733
+      placeholder-tiles-flat-base-32x32-ocean-wash_45: -5363231981792441672
+      placeholder-tiles-flat-base-32x32-ocean-wash_46: -9018381000932636015
+      placeholder-tiles-flat-base-32x32-ocean-wash_47: -387273757180574940
+      placeholder-tiles-flat-base-32x32-ocean-wash_48: 7232759485359999140
+      placeholder-tiles-flat-base-32x32-ocean-wash_49: -5805163411275182808
+      placeholder-tiles-flat-base-32x32-ocean-wash_5: 8063715018755976714
+      placeholder-tiles-flat-base-32x32-ocean-wash_50: 2758412341864803188
+      placeholder-tiles-flat-base-32x32-ocean-wash_51: -4704185464837800460
+      placeholder-tiles-flat-base-32x32-ocean-wash_52: 19629193872548653
+      placeholder-tiles-flat-base-32x32-ocean-wash_53: 4696050902311993192
+      placeholder-tiles-flat-base-32x32-ocean-wash_54: 7131733789344792153
+      placeholder-tiles-flat-base-32x32-ocean-wash_55: -8564492326526805036
+      placeholder-tiles-flat-base-32x32-ocean-wash_56: 2622549009092444877
+      placeholder-tiles-flat-base-32x32-ocean-wash_57: 4665872018440925036
+      placeholder-tiles-flat-base-32x32-ocean-wash_58: 4070381209968181943
+      placeholder-tiles-flat-base-32x32-ocean-wash_59: 1427783522609421765
+      placeholder-tiles-flat-base-32x32-ocean-wash_6: 5110846671729299169
+      placeholder-tiles-flat-base-32x32-ocean-wash_60: -2101445228639873401
+      placeholder-tiles-flat-base-32x32-ocean-wash_61: -2686848757382323000
+      placeholder-tiles-flat-base-32x32-ocean-wash_62: 5411953551902979794
+      placeholder-tiles-flat-base-32x32-ocean-wash_63: -6838269428083172238
+      placeholder-tiles-flat-base-32x32-ocean-wash_64: 2746824263528914046
+      placeholder-tiles-flat-base-32x32-ocean-wash_65: 8310334343524627052
+      placeholder-tiles-flat-base-32x32-ocean-wash_66: 3702044327966906788
+      placeholder-tiles-flat-base-32x32-ocean-wash_67: 5913784717917087909
+      placeholder-tiles-flat-base-32x32-ocean-wash_68: -417865417122243246
+      placeholder-tiles-flat-base-32x32-ocean-wash_69: 4345565953584193311
+      placeholder-tiles-flat-base-32x32-ocean-wash_7: 7358062968749760579
+      placeholder-tiles-flat-base-32x32-ocean-wash_70: 5985280515496421849
+      placeholder-tiles-flat-base-32x32-ocean-wash_71: -4924380731290740305
+      placeholder-tiles-flat-base-32x32-ocean-wash_72: 3833155175527006829
+      placeholder-tiles-flat-base-32x32-ocean-wash_73: 8917064853812674968
+      placeholder-tiles-flat-base-32x32-ocean-wash_74: 3855692385824235927
+      placeholder-tiles-flat-base-32x32-ocean-wash_75: 913827626901964431
+      placeholder-tiles-flat-base-32x32-ocean-wash_76: 3790105689823015937
+      placeholder-tiles-flat-base-32x32-ocean-wash_77: 113896820516410049
+      placeholder-tiles-flat-base-32x32-ocean-wash_78: -1777347219050543064
+      placeholder-tiles-flat-base-32x32-ocean-wash_79: 7793434343754611366
+      placeholder-tiles-flat-base-32x32-ocean-wash_8: -846801300752017638
+      placeholder-tiles-flat-base-32x32-ocean-wash_80: 2895661641856184404
+      placeholder-tiles-flat-base-32x32-ocean-wash_81: -8599432761892540715
+      placeholder-tiles-flat-base-32x32-ocean-wash_82: -4294848672234572867
+      placeholder-tiles-flat-base-32x32-ocean-wash_83: -8916914461904736336
+      placeholder-tiles-flat-base-32x32-ocean-wash_84: -3211937646875090537
+      placeholder-tiles-flat-base-32x32-ocean-wash_85: -3627299761563631716
+      placeholder-tiles-flat-base-32x32-ocean-wash_86: 4666956105999641904
+      placeholder-tiles-flat-base-32x32-ocean-wash_87: 2002986396683189212
+      placeholder-tiles-flat-base-32x32-ocean-wash_88: -70024322962986275
+      placeholder-tiles-flat-base-32x32-ocean-wash_89: -3533579182142729956
+      placeholder-tiles-flat-base-32x32-ocean-wash_9: 6632151905485307033
+      placeholder-tiles-flat-base-32x32-ocean-wash_90: 9092002271908265066
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
