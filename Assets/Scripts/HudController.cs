@@ -27,8 +27,8 @@ public class HudController : MonoBehaviour
     int selected = -1;
     void Start()
     {
-        StackPusher();
-        //LightsOut();
+        //StackPusher();
+        LightsOut();
     }
 
     void Update()

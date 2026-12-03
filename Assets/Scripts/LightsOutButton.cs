@@ -15,7 +15,7 @@ public class LightsOutButton : MonoBehaviour, IPointerDownHandler
     void Awake()
     {
         image = GetComponent<UnityEngine.UI.Image>();
-        controller = transform.parent.GetComponent<HudController>();
+        controller = transform.parent.transform.parent.GetComponent<HudController>();
     }
 
     public void OnPointerDown(PointerEventData click)
