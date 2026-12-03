@@ -33,7 +33,7 @@ public class HudController : MonoBehaviour
 
     void Update()
     {
-        //Debug.Log(selected);
+        Debug.Log(selected);
     }
 
     void StackPusher() {
@@ -76,12 +76,11 @@ public class HudController : MonoBehaviour
                 {
                     selected = i;
                 }
-                Debug.Log(items[i,0] + ", " + items[i,1]);
             }
         }
         else
         {
-            for (int i = 0; i < 4; i++)
+            for (int i = 0; i < 3; i++)
             {
                 if (items[i,0] == x && items[i,1] == y)
                 {

@@ -15,7 +15,6 @@ public class PushHover : MonoBehaviour, IPointerDownHandler
     public void OnPointerDown(PointerEventData click)
     {
         hudcontroller.push(cords[0] - 5,cords[1] - 2);
-        Debug.Log("Clicked");
     }
 
     void Update()
