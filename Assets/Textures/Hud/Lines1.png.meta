@@ -1,10 +1,49 @@
 fileFormatVersion: 2
-guid: 15422ea006cf89d4882fffbc4a004b22
+guid: 816e869e6e3db6c4a8b3fc23f0f84796
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -935441400085622153
-    second: THE LINES_theHud1_0
+      213: -5475956279112727734
+    second: THE LINES_sprite_1_0
+  - first:
+      213: 1923141675635378986
+    second: THE LINES_sprite_1_1
+  - first:
+      213: 2978948355155826224
+    second: THE LINES_sprite_1_2
+  - first:
+      213: -6830515667177518920
+    second: THE LINES_sprite_1_3
+  - first:
+      213: 207796135733430446
+    second: THE LINES_sprite_1_4
+  - first:
+      213: -6156741793664308755
+    second: THE LINES_sprite_1_5
+  - first:
+      213: -5723164771990045309
+    second: THE LINES_sprite_1_6
+  - first:
+      213: -7217807362635000971
+    second: THE LINES_sprite_1_7
+  - first:
+      213: 7288963003930041206
+    second: THE LINES_sprite_1_8
+  - first:
+      213: 3725742170695842893
+    second: THE LINES_sprite_1_9
+  - first:
+      213: 1389008189716885688
+    second: THE LINES_sprite_1_10
+  - first:
+      213: 5434608337676502762
+    second: THE LINES_sprite_1_11
+  - first:
+      213: -8155611625550461473
+    second: THE LINES_sprite_1_12
+  - first:
+      213: 1906350026762069199
+    second: THE LINES_sprite_1_13
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -37,7 +76,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -102,13 +141,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: THE LINES_theHud1_0
+      name: THE LINES_sprite_1_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 128
-        height: 128
+        x: 8
+        y: 354
+        width: 366
+        height: 8
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -117,8 +156,294 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 772d3b7b005a403f0800000000000000
-      internalID: -935441400085622153
+      spriteID: a438ae9e6ce7104b0800000000000000
+      internalID: -5475956279112727734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: THE LINES_sprite_1_1
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 333
+        width: 366
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2b0ffc2a2f50ba10800000000000000
+      internalID: 1923141675635378986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: THE LINES_sprite_1_2
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 312
+        width: 366
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0361c41feb9575920800000000000000
+      internalID: 2978948355155826224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: THE LINES_sprite_1_3
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 291
+        width: 366
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b8c429b0322531a0800000000000000
+      internalID: -6830515667177518920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: THE LINES_sprite_1_4
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 271
+        width: 366
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea807180c7d32e200800000000000000
+      internalID: 207796135733430446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: THE LINES_sprite_1_5
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 250
+        width: 366
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de966de55fbde8aa0800000000000000
+      internalID: -6156741793664308755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: THE LINES_sprite_1_6
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 229
+        width: 366
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38df08666fb3390b0800000000000000
+      internalID: -5723164771990045309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: THE LINES_sprite_1_7
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 208
+        width: 366
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57311fcf17235db90800000000000000
+      internalID: -7217807362635000971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: THE LINES_sprite_1_8
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 187
+        width: 366
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67bd636cb39972560800000000000000
+      internalID: 7288963003930041206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: THE LINES_sprite_1_9
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 166
+        width: 366
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4cb401b3ce74b330800000000000000
+      internalID: 3725742170695842893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: THE LINES_sprite_1_10
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 145
+        width: 363
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b0fe2ad69fb64310800000000000000
+      internalID: 1389008189716885688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: THE LINES_sprite_1_11
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 124
+        width: 339
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae685944d7b9b6b40800000000000000
+      internalID: 5434608337676502762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: THE LINES_sprite_1_12
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 103
+        width: 318
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd5c405df6271de80800000000000000
+      internalID: -8155611625550461473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: THE LINES_sprite_1_13
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 83
+        width: 297
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc4a5b2cf37b47a10800000000000000
+      internalID: 1906350026762069199
       vertices: []
       indices: 
       edges: []
@@ -137,7 +462,20 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      THE LINES_theHud1_0: -935441400085622153
+      THE LINES_sprite_1_0: -5475956279112727734
+      THE LINES_sprite_1_1: 1923141675635378986
+      THE LINES_sprite_1_10: 1389008189716885688
+      THE LINES_sprite_1_11: 5434608337676502762
+      THE LINES_sprite_1_12: -8155611625550461473
+      THE LINES_sprite_1_13: 1906350026762069199
+      THE LINES_sprite_1_2: 2978948355155826224
+      THE LINES_sprite_1_3: -6830515667177518920
+      THE LINES_sprite_1_4: 207796135733430446
+      THE LINES_sprite_1_5: -6156741793664308755
+      THE LINES_sprite_1_6: -5723164771990045309
+      THE LINES_sprite_1_7: -7217807362635000971
+      THE LINES_sprite_1_8: 7288963003930041206
+      THE LINES_sprite_1_9: 3725742170695842893
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
