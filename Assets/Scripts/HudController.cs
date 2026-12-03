@@ -1,3 +1,4 @@
+using System;
 using System.ComponentModel.Design;
 using System.Numerics;
 using Unity.VisualScripting;
@@ -10,7 +11,7 @@ public class HudController : MonoBehaviour
     [SerializeField]
     int LightsOutSize;
     [SerializeField]
-    GameObject tiles;
+    GameObject border;
     [SerializeField]
     GameObject underlines;
     [SerializeField]
@@ -24,23 +25,36 @@ public class HudController : MonoBehaviour
     GameObject[][] grid;
     int[,] items;
     GameObject[] itemObjects = new GameObject[4];
+    GameObject selection;
     int selected = -1;
     void Start()
     {
-        //StackPusher();
-        LightsOut();
+        StartGame();
+    }
+
+    void StartGame() {
+        switch (UnityEngine.Random.Range(0,2))
+        {
+            case 0:
+                StackPusher();
+                break;
+            case 1:
+                LightsOut();
+                break;
+        }
     }
 
     void Update()
     {
-        Debug.Log(selected);
+        
     }
 
     void StackPusher() {
+        hover.SetActive(true);
         items = new int[4,2];
         box.SetActive(true);
         pusher.SetActive(true);
-        GameObject border = Instantiate(tiles, new UnityEngine.Vector3(0,0,0), UnityEngine.Quaternion.identity);
+        border.SetActive(true);
         border.SetActive(true);
         border.transform.SetParent(underlines.transform);
         border.transform.localScale = new UnityEngine.Vector3(.6f,.6f,.6f);
@@ -48,8 +62,14 @@ public class HudController : MonoBehaviour
 
         pusher.transform.SetParent(underlines.transform);
         pusher.transform.localScale = new UnityEngine.Vector3(.06f,.06f,.06f);
-        items[0,0] = Random.Range(0,6);
-        items[0,1] = Random.Range(0,6);
+        while (true) {
+            items[0,0] = UnityEngine.Random.Range(0,7);
+            items[0,1] = UnityEngine.Random.Range(0,7);
+            if (!(items[0,0] == 3 && items[0,1] == 3))
+            {
+                break;
+            }
+        }
         pusher.transform.position = new UnityEngine.Vector3(transform.position.x + -12f*6 + (items[0,0] - 3) * 48,transform.position.y + 6*.27f + (items[0,1] - 3) * 48,0);
         itemObjects[0] = pusher;
 
@@ -59,8 +79,14 @@ public class HudController : MonoBehaviour
             obj.GetComponent<StackPushed>().init();
             obj.transform.SetParent(underlines.transform);
             obj.transform.localScale = new UnityEngine.Vector3(.1f,.1f,.1f);
-            items[i+1,0] = Random.Range(0,6);
-            items[i+1,1] = Random.Range(0,6);
+            inner:
+            items[i+1,0] = UnityEngine.Random.Range(0,7);
+            items[i+1,1] = UnityEngine.Random.Range(0,7);
+            for (int j = 0; j < i + 1; j++)
+            {
+                if (items[j,0] == items[i+1,0] && items[j,1] == items[i+1,1] || items[i+1,0] == 3 && items[i+1,1] == 3)
+                goto inner;
+            }
             obj.GetComponent<StackPushed>().move(items[i+1,0],items[i+1,1]);
             itemObjects[i+1] = obj;
         }
@@ -68,26 +94,81 @@ public class HudController : MonoBehaviour
     
     public bool push(int x, int y)
     {
+        if (x < 0 || x > 6 || y < 0 || y > 6)
+        {
+            selected = -1;
+            Destroy(selection);
+            return false;
+        }
         if (selected == -1)
         {
             for (int i = 0; i < 4; i++)
             {
-                if (items[i,0] == x && items[i,1] == y)
+                if (items[i,0] == x && items[i,1] == y && Math.Abs(items[i,0] - items[0,0]) <= 1 && Math.Abs(items[i,1] - items[0,1]) <= 1)
                 {
                     selected = i;
+                    selection = Instantiate(hover);
+                    selection.transform.SetParent(underlines.transform);
+                    selection.GetComponent<PushHover>().setCords(x,y);
                 }
             }
         }
         else
         {
-            for (int i = 0; i < 3; i++)
+            if (items[selected,0] == -1)
+            {
+                return false;
+            }
+            for (int i = 0; i < 4; i++)
             {
                 if (items[i,0] == x && items[i,1] == y)
                 {
-                    itemObjects[i+1].GetComponent<StackPushed>().move(x,y);
+                    selected = -1;
+                    Destroy(selection);
+                    return false;
                 }
-                selected = -1;
             }
+            if (selected == 0 && (x != 3 || y != 3))
+            {
+                items[selected,0] = x;
+                items[selected,1] = y;
+                pusher.transform.position = new UnityEngine.Vector3(transform.position.x + -12f*6 + (items[0,0] - 3) * 48,transform.position.y + 6*.27f + (items[0,1] - 3) * 48,0);
+            }
+            else
+            {
+                if (!(Math.Abs(items[selected,0] - items[0,0]) <= 1 && Math.Abs(items[selected,1] - items[0,1]) <= 1 && Math.Abs(items[0,0] - x) <= 1 && Math.Abs(items[0,1] - y) <= 1))
+                {
+                    selected = -1;
+                    Destroy(selection);
+                    return false;
+                }
+                items[selected,0] = x;
+                items[selected,1] = y;
+                itemObjects[selected].GetComponent<StackPushed>().move(x,y);
+                if (x == 3 && y == 3)
+                {
+                    items[selected,0] = -1;
+                    Destroy(itemObjects[selected]);
+                    for (int i = 1; i < 4; i++)
+                    {
+                        if (items[i,0] != -1)
+                        {
+                            break;
+                        }
+                        if (i == 3)
+                        {
+                            hover.SetActive(false);
+                            border.SetActive(false);
+                            pusher.SetActive(false);
+                            box.SetActive(false);
+                            Destroy(selection);
+                            StartGame();
+                        }
+                    }
+                }
+            }
+            selected = -1;
+            Destroy(selection);
         }
         
         return false;
@@ -115,7 +196,7 @@ public class HudController : MonoBehaviour
         
         for (int i = 0; i < 3; i++)
         {
-            grid[Random.Range(0,3)][Random.Range(0,3)].GetComponent<LightsOutButton>().Setup();
+            grid[UnityEngine.Random.Range(0,4)][UnityEngine.Random.Range(0,4)].GetComponent<LightsOutButton>().Setup();
         }
 
     }
@@ -151,7 +232,7 @@ public class HudController : MonoBehaviour
             {
                 Destroy(grid[i][j]);
             }
-            LightsOut();
         }
+        StartGame();
     }
 }

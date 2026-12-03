@@ -476,7 +476,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
+  m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
@@ -836,7 +836,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 0.42745098}
+  m_Color: {r: 1, g: 1, b: 1, a: 0}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -998,12 +998,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   LightsOutButton: {fileID: 1990057439}
   LightsOutSize: 4
-  tiles: {fileID: 1076532721}
+  border: {fileID: 1076532721}
   underlines: {fileID: 822176624}
   stackpushed: {fileID: 296366993}
   box: {fileID: 491774945}
   pusher: {fileID: 1468843483}
-  hover: {fileID: 0}
+  hover: {fileID: 1437328081}
 --- !u!1 &1468843483
 GameObject:
   m_ObjectHideFlags: 0
