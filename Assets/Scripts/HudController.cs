@@ -1,6 +1,5 @@
 using System;
-using System.ComponentModel.Design;
-using System.Numerics;
+using System.Collections;
 using Unity.VisualScripting;
 using UnityEngine;
 
@@ -22,17 +21,22 @@ public class HudController : MonoBehaviour
     GameObject pusher;
     [SerializeField]
     GameObject hover;
+    [SerializeField]
+    GameObject SequenceButton;
     GameObject[][] grid;
     int[,] items;
     GameObject[] itemObjects = new GameObject[4];
     GameObject selection;
     int selected = -1;
+    GameObject[] buttons;
     void Start()
     {
         StartGame();
     }
 
     void StartGame() {
+        Sequencer();
+        /*
         switch (UnityEngine.Random.Range(0,2))
         {
             case 0:
@@ -42,11 +46,47 @@ public class HudController : MonoBehaviour
                 LightsOut();
                 break;
         }
+        */
     }
 
     void Update()
     {
         
+    }
+
+    void Sequencer()
+    {
+        buttons = new GameObject[6];
+        for (int i = 0; i < 6; i++)
+        {
+            buttons[i] = Instantiate(SequenceButton);
+            buttons[i].SetActive(true);
+            buttons[i].transform.SetParent(underlines.transform);
+            buttons[i].GetComponent<SequenceButton>().setTexture(i);
+            spacing:
+            buttons[i].transform.position = transform.position;
+            buttons[i].transform.position += new UnityEngine.Vector3(UnityEngine.Random.Range(-30 * 8,16 * 8), UnityEngine.Random.Range(-24 * 6,24 * 6), 0);
+            for (int j = 0; j < i; j++)
+            {
+                if (Vector3.Distance(buttons[i].transform.position, buttons[j].transform.position) < 80) {
+                goto spacing;
+                }
+            }
+        }
+        StartCoroutine(SequenceLoop());
+    }
+    
+    IEnumerator SequenceLoop()
+    {
+        for (int i = 0; i < 6; i++) {
+            randomizer:
+            int rand = UnityEngine.Random.Range(0,6);
+            if (buttons[rand] == null)
+            goto randomizer;
+            buttons[rand].GetComponent<SequenceButton>().activate();
+            yield return new WaitUntil(() => buttons[rand] == null);
+        }
+        StartGame();
     }
 
     void StackPusher() {
